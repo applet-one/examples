@@ -1,0 +1,6 @@
+dist/
+node_modules/
+.applet/
+worker/assets.generated.js
+playwright-report/
+test-results/
